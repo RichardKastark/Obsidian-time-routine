@@ -1,0 +1,215 @@
+/* Basic styling for the routine timer */
+.routine-timer-container {
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 24px;
+    background-color: var(--background-secondary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--font-interface);
+    position: relative;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.routine-timer-header {
+    text-align: center;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.routine-timer-title {
+    font-size: 1.8em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--text-normal);
+}
+
+.routine-timer-description {
+    font-size: 1em;
+    color: var(--text-muted);
+}
+
+.routine-timer-total {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: var(--text-muted);
+    background-color: var(--background-primary);
+    padding: 4px 8px;
+    border-radius: 12px;
+}
+
+.routine-timer-play-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    font-size: 32px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.routine-timer-play-btn:hover {
+    background-color: var(--interactive-accent-hover);
+}
+
+.routine-timer-play-btn:active {
+    transform: scale(0.95);
+}
+
+/* Active State UI */
+.routine-active-header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 32px;
+    align-items: center;
+}
+
+.routine-active-stop-btn {
+    cursor: pointer;
+    color: var(--text-muted);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.routine-active-stop-btn:hover {
+    background-color: var(--background-modifier-hover);
+    color: var(--text-normal);
+}
+
+.routine-active-total-time {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: var(--interactive-accent);
+}
+
+.routine-active-scheduled {
+    font-size: 1em;
+    font-weight: bold;
+    color: var(--text-muted);
+    text-align: left;
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+.routine-active-task-name {
+    font-size: 2.2em;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+    margin-bottom: 12px;
+    color: var(--text-normal);
+    line-height: 1.2;
+}
+
+.routine-active-progress-container {
+    width: 100%;
+    height: 12px;
+    background-color: var(--background-modifier-border);
+    border-radius: 6px;
+    margin-bottom: 24px;
+    overflow: hidden;
+}
+
+.routine-active-progress-bar {
+    height: 100%;
+    background-color: var(--interactive-accent);
+    width: 0%;
+    transition: width 1s linear;
+}
+
+.routine-active-up-next {
+    font-size: 0.9em;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.routine-active-timer {
+    font-size: 4em;
+    font-weight: bold;
+    margin-bottom: 32px;
+    font-family: var(--font-monospace);
+    color: var(--text-normal);
+}
+
+.routine-active-controls {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.routine-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-normal);
+    font-size: 1.5em;
+    padding: 12px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.routine-btn:hover {
+    background-color: var(--background-modifier-hover);
+}
+
+.routine-btn-skip {
+    color: var(--text-muted);
+    font-size: 1.2em;
+}
+
+.routine-btn-primary {
+    background-color: var(--interactive-accent);
+    color: var(--text-on-accent);
+    width: 64px;
+    height: 64px;
+    font-size: 2em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.routine-btn-primary:hover {
+    background-color: var(--interactive-accent-hover);
+    color: var(--text-on-accent);
+}
+
+.routine-btn-primary:active {
+    transform: scale(0.95);
+}
+
+/* Fix mobile scaling inside Obsidian */
+@media (max-width: 480px) {
+    .routine-timer-container {
+        padding: 16px;
+        border: none;
+        background: transparent;
+    }
+    
+    .routine-active-task-name {
+        font-size: 1.8em;
+    }
+    
+    .routine-active-timer {
+        font-size: 3em;
+    }
+}

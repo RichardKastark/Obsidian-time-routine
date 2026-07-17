@@ -1,0 +1,10 @@
+{
+	"id": "Obsidian-time-routine",
+	"name": "Obsidian Time Routine Tracker",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "A step-by-step routine tracker for Obsidian, designed to help with ADHD by guiding you through routines.",
+	"author": "RichardKastark",
+	"authorUrl": "https://github.com/RichardKastark",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,13 @@
+# Dependencias de Node
+node_modules/
+
+# Archivos del sistema operativo y logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Entornos virtuales / Variables de entorno
+.env
+.venv/
+venv/
+env/
